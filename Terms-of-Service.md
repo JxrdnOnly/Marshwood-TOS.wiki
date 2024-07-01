@@ -3,6 +3,7 @@
   <p>Last updated: 6/30/2024</p>
   <h2>Introduction</h2>
   <p>Lukey Wukey 🐻 is used for communication and conversating with server members, he is a chatbot used to conversate with other members.</p>
+  <p>By using our bot, you also agree to the terms of service and privacy policy of Shapes, Inc., our hosting service provider. We may share certain data with Shapes, Inc. as necessary to provide our services, and Shapes, Inc. may have access to certain user data as part of their hosting services.</p>
   <h2>Terms of Service</h2>
   <ol>
     <li>Respectful Behavior: Users must engage in respectful and appropriate behavior while interacting with Lukey Wukey 🐻 and other users. Harassment, hate speech, discrimination, or any form of abusive behavior will not be tolerated.</li>
