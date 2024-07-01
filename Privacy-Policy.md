@@ -3,7 +3,7 @@
 <p>Last updated: 7/1/2024</p>
 <h2>Introduction</h2>
 <p>Lukey Wukey 🐻 is used for communication and conversating with server members, he is a chatbot used to conversate with other members.</p>
-<p>By using our bot, you also agree to the terms of service and privacy policy of Shapes Inc., our hosting service provider. We may share certain data with Shapes Inc. as necessary to provide our services, and Shapes Inc. may have access to certain user data as part of their hosting services.</p>
+<p>By using our bot, you also agree to the terms of service and privacy policy of Shapes, Inc., our hosting service provider. We may share certain data with Shapes, Inc. as necessary to provide our services, and Shapes, Inc. may have access to certain user data as part of their hosting services.</p>
 <h2>What Data We Collect</h2>
 <p>(i) Personal Information. This is information that directly or indirectly identifies you, such as your name, email address, credit card information, or other identifying information about you, or information that would, when combined with other information you provide or that is broadly available, be likely to identify you.</p>
 <p>(ii) Other Information. Other Information is information that is not Personal Information. Other Information does not, by itself, individually identify you, such as browser type, operating system, technical data, and usage. We may link together different types of Other Information or link Other Information to Personal Information.</p>
